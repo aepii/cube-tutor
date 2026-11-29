@@ -354,7 +354,7 @@ requires-dist = [
     { name = "opentelemetry-instrumentation", specifier = ">=0.66b2" },
     { name = "passlib", specifier = ">=1.7.4" },
     { name = "psycopg2-binary", specifier = ">=2.9.11" },
-    { name = "pydantic", extras = ["email"], specifier = ">=2.12.5" },
+    { name = "pydantic", extras = ["email"], specifier = ">=2.14.4" },
     { name = "pydantic-settings", specifier = ">=2.12.0" },
     { name = "pyjwt", specifier = ">=2.10.1" },
     { name = "python-dotenv", specifier = ">=1.2.1" },
