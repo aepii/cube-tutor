@@ -68,7 +68,7 @@ jobs:
           echo "resource_group=rg-cubetutor-$short" >> "$GITHUB_OUTPUT"
           echo "params=infra/$short.bicepparam" >> "$GITHUB_OUTPUT"
       - name: azure login (OIDC)
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           # Variables, not secrets: IDs aren't credentials. The federated
           # credential on the identity trusts only this repo + environment.
@@ -177,7 +177,7 @@ jobs:
       # Expo inlines EXPO_PUBLIC_* at build time, so each environment gets its own
       # build of the deployed commit (same commit + lockfile as the image). The one
       # exception to "nothing rebuilt" (docs/ci-cd.md).
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
